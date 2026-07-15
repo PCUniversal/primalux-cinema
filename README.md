@@ -1,2 +1,2 @@
-# primalux-cinema
+# primaluxcinema
 Official website for PrimaLux Cinema and the PrimaLux Cinema Universe (PCU).
